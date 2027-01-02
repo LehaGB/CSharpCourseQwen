@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="src/Module01.Basics/Lesson01.HelloWorld/Lesson01.HelloWorld.csproj" Id="b3d6fe05-b87e-4386-996f-3216e5a51f87" />
+  <Project Path="src/Module01.Basics/Lesson02.Variables/Lesson02.Variables.csproj" Id="723118e0-abdc-4a4f-91cb-68c03c9bdc94" />
 </Solution>
